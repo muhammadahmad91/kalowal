@@ -1,0 +1,1 @@
+console.log("trainig ker raha hon")
